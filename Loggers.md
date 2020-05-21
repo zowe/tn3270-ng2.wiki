@@ -3,7 +3,7 @@ If you need to increase logging to diagnose an issue, below is a list of the log
 | log name | purpose |
 |----------|---------|
 | org.zowe.terminal.core.message | Logs the network-level communication between terminal & server |
-| org.zowe.terminal.core.protocol | Logs the protocol parsing of bytes received by com.rs.tecore.message |
+| org.zowe.terminal.core.protocol | Logs the protocol parsing of bytes received by org.zowe.terminal.core.message |
 | org.zowe.terminal.core.telnet | Logs the telnet handshake and any negotiation thereafter |
 | org.zowe.terminal.core.event | Logs handling of user-driven events (Mouse click, etc) |
 
