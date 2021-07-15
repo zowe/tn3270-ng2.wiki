@@ -21,7 +21,7 @@ Enter | Enter, NumpadEnter |
 Erase End of Field (EOF) | Ctrl+e | Erases from cursor position to end of field
 Erase Field | Ctrl+l | Erases entire field
 Erase Input | | Erases contents of all input fields
-Erase Word | | Erasesuntil next word, including whitespace
+Erase Word | | Erases until next word, including whitespace
 Home | Home, NumpadHome |
 Insert | Insert, NumpadInsert | Toggles insert text mode
 New Line | Shift+Enter, Shift+NumpadEnter | Moves cursor to field on next row
