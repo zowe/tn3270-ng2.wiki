@@ -10,3 +10,6 @@ If you need to increase logging to diagnose an issue, below is a list of the log
 These can be turned up or down in verbosity via the Zowe UI Logger:  https://github.com/zowe/zlux/wiki/Logging#logger-api
 
 Ex. `ZoweZLUX.logger.setLogLevelForComponentName('org.zowe.terminal.core.message',5);` where 5 is the highest level, and 0 is the lowest.
+
+## Developing/debugging
+For the developing or debugging purposes, the logger verbosity can be changed in the developer's console.
