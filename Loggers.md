@@ -12,6 +12,6 @@ These can be turned up or down in verbosity via the Zowe UI Logger:  https://git
 Ex. `ZoweZLUX.logger.setLogLevelForComponentName('org.zowe.terminal.core.message',5);` where 5 is the highest level, and 0 is the lowest.
 
 ## Developing/debugging
-For the developing or debugging purposes, the logger verbosity can be changed in the developer's console:
+For the developing or debugging purposes, the logger verbosity can be changed in the developer's console only:
 
 ![image](https://user-images.githubusercontent.com/66114686/141452068-3522720b-1fc5-4f1a-bee9-90e6dd130218.png)
